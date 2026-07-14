@@ -1,0 +1,6 @@
+{
+  "name": "Suivi de Scores",
+  "description": "Une application élégante pour suivre les scores de vos jeux de société de 2 à 12 joueurs avec historique et graphiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
