@@ -1,9 +1,10 @@
 import { Game } from '../types';
 import { formatDate } from '../utils';
 import { motion } from 'motion/react';
-import { Plus, Trophy, Trash2, Play, Users, Calendar, Gamepad2, AlertTriangle, Eye } from 'lucide-react';
+import { Plus, Trophy, Trash2, Play, Users, Calendar, AlertTriangle, Eye } from 'lucide-react';
 import { useState } from 'react';
 import { useLanguage } from '../i18n';
+import gameLogo from '../assets/game-logo.jpg';
 
 interface HomeViewProps {
   activeGame: Game | null;
@@ -44,7 +45,7 @@ export default function HomeView({
           transition={{ duration: 0.5, type: 'spring' }}
           className="inline-flex items-center justify-center p-4 bg-indigo-50 text-indigo-600 rounded-2xl shadow-sm border border-indigo-100/50"
         >
-          <Gamepad2 size={32} className="stroke-[2.25]" />
+           <img src={gameLogo} alt="Logo du jeu" className="w-10 h-10 object-contain" />
         </motion.div>
         <motion.h2
           initial={{ y: 10, opacity: 0 }}
