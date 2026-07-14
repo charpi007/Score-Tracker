@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Android signing keys (sensitive!)
+*.jks
+
+# Editor config
+.vscode/
+
+# Build output
+dist/
+android/
+
+# Environment variables
+.env
+.env.local
